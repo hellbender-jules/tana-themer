@@ -5,6 +5,14 @@ All notable changes to Tana Themer (themes for Tana Outliner) are documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **Sage** and **Harbor** themes (`themes.js`; userscript 1.5.0).
+- **Tana CSS Switcher** (`custom-css/`): a small AppleScript app that writes a chosen theme into Tana's
+  custom CSS. `custom-css/build-app.sh` regenerates `themes/*.css` from `themes.js` and builds the app,
+  with its own orange icon (`AppIcon.icns`, drawn by `make_icon.swift`).
+
 ## [3.3.4] — 2026-05-21
 
 ### Fixed
