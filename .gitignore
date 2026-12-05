@@ -30,3 +30,6 @@ notarization.log
 # are generated locally per build and shouldn't be tracked)
 Tana Themer.app/Contents/_CodeSignature/
 Tana Themer.app/Contents/CodeResources
+
+# Tana CSS Switcher build output (custom-css/build-app.sh)
+custom-css/Tana CSS Switcher.app/
